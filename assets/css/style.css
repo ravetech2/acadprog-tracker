@@ -1,0 +1,308 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f6fa;
+  color: #172033;
+  font:
+    15px/1.6 Arial,
+    sans-serif;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background: #fff;
+  border-bottom: 1px solid #e5e9f0;
+  gap: 20px;
+}
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  color: #172033;
+  text-decoration: none;
+}
+.brand span {
+  color: #4667d5;
+}
+.topbar nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.topbar nav a {
+  color: #43506a;
+  text-decoration: none;
+}
+.container {
+  max-width: 1100px;
+  margin: 38px auto;
+  padding: 0 20px;
+  min-height: 70vh;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 0;
+}
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.1;
+  margin: 8px 0;
+}
+.hero-card,
+.panel,
+.auth-card {
+  background: white;
+  border: 1px solid #e5e9f0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 28px #19284a0a;
+}
+.hero-card {
+  min-width: 260px;
+}
+.eyebrow {
+  letter-spacing: 2px;
+  color: #4667d5;
+  font-weight: 700;
+  font-size: 12px;
+}
+.btn {
+  display: inline-block;
+  background: #4667d5;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+.btn.outline {
+  background: white;
+  color: #4667d5;
+  border: 1px solid #4667d5;
+}
+.btn.small {
+  padding: 6px 10px;
+}
+.auth-card {
+  max-width: 480px;
+  margin: 30px auto;
+}
+.auth-card form,
+label {
+  display: block;
+}
+.auth-card label,
+form > label {
+  margin: 12px 0;
+  color: #45516a;
+  font-weight: 600;
+}
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px 11px;
+  border: 1px solid #d6dce7;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  color: #172033;
+}
+select[multiple] {
+  min-height: 110px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+.stat {
+  background: white;
+  border: 1px solid #e5e9f0;
+  border-radius: 14px;
+  padding: 18px;
+}
+.stat b {
+  display: block;
+  font-size: 30px;
+}
+.stat small {
+  color: #65718a;
+}
+.panel {
+  margin: 18px 0;
+}
+.heading h1,
+h1 {
+  margin: 4px 0 12px;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  text-align: left;
+  padding: 11px;
+  border-bottom: 1px solid #e9edf3;
+  vertical-align: middle;
+}
+th {
+  color: #59657b;
+  font-size: 13px;
+}
+.notice {
+  background: #eaf4ff;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+.error {
+  color: #b42318;
+}
+.link {
+  border: 0;
+  background: none;
+  color: #b42318;
+  cursor: pointer;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.badge {
+  background: #edf1fb;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.progress {
+  height: 12px;
+  background: #e8edf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: #4667d5;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #7b8496;
+}
+@media (max-width: 650px) {
+  .hero {
+    display: block;
+  }
+  .hero-card {
+    margin-top: 25px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media print {
+  .topbar,
+  footer,
+  .btn {
+    display: none !important;
+  }
+  .container {
+    max-width: none;
+    margin: 0;
+  }
+}
+/* Account removal action */
+.btn.danger {
+  background: #b42318;
+  color: #fff;
+  border: 1px solid #b42318;
+}
+.btn.danger:hover {
+  background: #8f1d15;
+}
+
+/* Round status indicators: submitted, late, and not submitted */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.status-dot {
+  width: 10px;
+  height: 10px;
+  flex: 0 0 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.status-submitted {
+  color: #187442;
+  background: #e9f8ef;
+  border-color: #bce8cb;
+}
+.status-submitted .status-dot {
+  background: #22a35a;
+}
+.status-late {
+  color: #9a5700;
+  background: #fff4df;
+  border-color: #f4d49a;
+}
+.status-late .status-dot {
+  background: #f59e0b;
+}
+.status-not-submitted {
+  color: #a32121;
+  background: #fff0f0;
+  border-color: #f3c2c2;
+}
+.status-not-submitted .status-dot {
+  background: #dc2626;
+}
+
+.submission-form {
+  margin-top: 18px;
+  padding: 16px;
+  background: #f8faff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+}
+.submission-form small {
+  color: #65718a;
+}
+.submission-form input[type="file"] {
+  background: #fff;
+}
